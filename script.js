@@ -1,5 +1,5 @@
 // Cole aqui o link do App da Web (veja LEIA-ME.txt)
-const API="https://docs.google.com/spreadsheets/d/1rDCAYZutmK88Jvesnj5WoZ0hjZ8CnY4xciPGo_w8vnc/edit?gid=1614465658#gid=1614465658";
+const API="https://script.google.com/macros/s/AKfycbyqjSPEZLZb8g9PXxhjQt6RzTER_kmlITEEZujTEYnMh64oOK-SECdpn6RQAZpSh42syw/exec";
 // EDITE AQUI: número do studio (11978298772), serviços e horários
 const WHATS="5511978298772";
 const S=[["Extensão de cílios fio a fio",150,120],["Volume russo",200,150],["Manutenção de cílios",90,60],["Manicure",40,45],["Pedicure",45,45],["Alongamento em gel",160,150]];
