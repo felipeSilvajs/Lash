@@ -1,0 +1,14 @@
+Lash da Bru - agenda que bloqueia horários ocupados
+
+1. Crie uma planilha nova no Google (sheets.new).
+2. Extensões > Apps Script. Apague o conteúdo, cole o Codigo.gs e salve.
+3. Implantar > Nova implantação > App da Web.
+   Executar como: Eu. Quem pode acessar: Qualquer pessoa.
+   Autorize e copie o link que termina em /exec.
+4. Em script.js, troque COLE_O_LINK_AQUI por esse link.
+5. Publique index.html, style.css e script.js juntos (ex.: Netlify).
+6. Teste: reserve um horário e confira se ele aparece bloqueado em outro celular.
+
+Para liberar um horário cancelado, apague a linha na aba Reservas.
+Ao mudar serviços ou horários, altere script.js E Codigo.gs, depois
+em Implantar > Gerenciar implantações, edite e escolha "Nova versão".

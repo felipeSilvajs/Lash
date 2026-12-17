@@ -1,0 +1,17 @@
+:root{color-scheme:light;--bg:#fbf4f6;--card:#fff;--ink:#3b1430;--mute:#7d5c72;--line:#ecd7df;--acc:#a8245f;--on:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1f0c19;--card:#2d1325;--ink:#fbe9f0;--mute:#c8a3b9;--line:#4d2a41;--acc:#f27bab;--on:#2a0a1b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1f0c19;--card:#2d1325;--ink:#fbe9f0;--mute:#c8a3b9;--line:#4d2a41;--acc:#f27bab;--on:#2a0a1b}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0)}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,sans-serif}
+main,header{max-width:640px;margin:auto;padding:0 20px}header{padding-top:44px}
+h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;margin:0}h1{font-size:clamp(2.6rem,11vw,4.2rem);line-height:1.05}h2{font-size:1.5rem;margin:36px 0 12px}
+p{color:var(--mute)}
+.esm{display:flex;gap:8px;margin-bottom:20px}.esm i{width:26px;height:44px;border-radius:13px 13px 6px 6px}
+label.s{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:8px;cursor:pointer}
+label.s:has(:checked){border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+label.s span{flex:1}small{display:block;color:var(--mute)}input{accent-color:var(--acc)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px}
+button[aria-pressed=true],#env{background:var(--acc);color:var(--on);border-color:var(--acc)}
+input[type=text],input[type=tel]{width:100%;font:inherit;padding:13px;margin-bottom:8px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#env{display:block;width:100%;font-weight:600;padding:15px;margin-top:12px}#msg{color:var(--acc);min-height:1.5em}
+a{color:var(--acc)}footer{text-align:center;padding:24px;color:var(--mute)}
